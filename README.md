@@ -3,7 +3,7 @@
 **ENGRAM** — the first AI memory system with machine-verified proofs against prompt injection and capability elevation.
 
 ```bash
-pip install crossagent
+pip install engram-ai
 ```
 
 ## Quickstart
@@ -41,7 +41,7 @@ Every AI agent with persistent memory is vulnerable to behavioral manipulation o
 ## Install
 
 ```bash
-pip install crossagent
+pip install engram-ai
 ```
 
 Requires Python 3.9+. Depends only on `httpx`.
